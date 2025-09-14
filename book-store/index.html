@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжный магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Мой книжный магазин</h1>
+    </header>
+
+    <nav>
+        <button id="userViewBtn">Пользователь</button>
+        <button id="adminViewBtn">Администратор</button>
+    </nav>
+
+    <main>
+        <!-- Фильтры пользователя -->
+        <section id="filters">
+            <label>Категория:
+                <select id="categoryFilter">
+                    <option value="all">Все</option>
+                </select>
+            </label>
+            <label>Автор:
+                <select id="authorFilter">
+                    <option value="all">Все</option>
+                </select>
+            </label>
+            <label>Год:
+                <select id="yearFilter">
+                    <option value="all">Все</option>
+                </select>
+            </label>
+        </section>
+
+        <!-- Список книг -->
+        <section id="bookList"></section>
+
+        <!-- Админ-панель -->
+        <section id="adminPanel" style="display:none; text-align:center; margin:20px;">
+            <h2>Административная панель</h2>
+            <input type="text" id="newTitle" placeholder="Название книги">
+            <input type="text" id="newAuthor" placeholder="Автор">
+            <input type="text" id="newCategory" placeholder="Категория">
+            <input type="number" id="newYear" placeholder="Год">
+            <input type="number" id="newPrice" placeholder="Цена">
+            <button id="addBookBtn">Добавить книгу</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
